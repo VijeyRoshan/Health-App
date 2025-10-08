@@ -1,4 +1,4 @@
 [
   { "heartRate": 78, "bp": "120/80", "spo2": 98 },
-  { "heartRate": 85, "bp": "125/82", "spo2": 97 }
+  { "heartRate": 85,  "bp": "125/82", "spo2": 97 }
 ]
